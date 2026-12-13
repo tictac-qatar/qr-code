@@ -179,6 +179,14 @@
         .link-phone i { color: var(--accent-bronze); }
         .link-phone:hover i { color: var(--accent-bronze) !important; }
 
+        /* Request service */
+        .link-request:focus-visible { outline: 3px solid var(--accent-bronze); outline-offset: 3px; }
+        .link-request .request-icon { color: inherit; flex: none; }
+        .links-list .request-label { display: flex; gap: 2px 9px; align-items: baseline; flex-wrap: wrap; }
+        .links-list .request-label-ar { font-family: Cairo, system-ui, sans-serif; line-height: 1.45; }
+        .links-list .request-label-en { font-size: 12px; }
+        .link-request .request-arrow { flex: none; margin-left: 6px; }
+
         /* Footer */
         .footer {
             margin-top: 35px;
@@ -210,6 +218,14 @@
 
         <!-- Action Links -->
         <div class="links-list">
+            <a href="https://tictac-qatar.github.io/tictac.qatar/app/" class="link-item link-request">
+                <div class="link-left">
+                    <svg class="request-icon" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>
+                    <span class="request-label"><span class="request-label-ar" lang="ar" dir="rtl">اطلب خدمة</span><span class="request-label-en">Request Service</span></span>
+                </div>
+                <svg class="request-arrow arrow-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg>
+            </a>
+
             <!-- Website -->
             <a href="https://tictac-qatar.github.io/tictac.qatar/" class="link-item link-web">
                 <div class="link-left">
